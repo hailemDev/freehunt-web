@@ -1,4 +1,4 @@
-:HL["/freehunt-web/_next/static/chunks/16fw-4gdhwj-q.css","style"]
+:HL["/freehunt-web/_next/static/chunks/181k2lpjr--uu.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"EL5FTUGhRwBcu3g6rpPl5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"syENNaaglTqoJ8NdrqmFr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
